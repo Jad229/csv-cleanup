@@ -1,0 +1,16 @@
+EmployeeID,Full Name,Hire Date,Salary,Department,Comments
+E001,John Smith ,2023/05/14,55000,Sales,Excellent performance
+E002,María García,14-06-2022,62500,marketing,"Café enthusiast; loves data"
+E003,José Müller,2021.11.01,58000,Engineering,"Grüezi! Works remote"
+E004,  Alice Chen  ,01/15/2023,unknown, sales ,Pending review
+E005,David Brown,2022-07-23,72000,IT ,Server room favorite
+E006,François Dupont,30/12/2021,69500,Marketing,"Œuvre d'art"
+E007;Jane Doe;2023-01-05;48500;HR;New hire
+E008,,2022-12-31,88000,Engineering,Missing name field
+E009,Li Wei,2023/02/30,53000,R&D,Invalid date test
+E010,Michael O'Brien,2021-07-15,,Sales,Salary missing
+E011,Søren Åkesson,2023.04.18,61000, engineering ,Scandinavian vowels: æøå
+E012,Ana Muñoz,2022-11-07,59000,sales,Promoted twice
+E013,Robert Tables,not-a-date,47000,HR,Date format error
+E014,Emily Clark,2023-01-01,999999,Sales,Salary outlier test
+E015,Günther Weiß,12.08.2022,64500,engineering,Straße 42
